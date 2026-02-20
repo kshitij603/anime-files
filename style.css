@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+html ,body {
+    background-color: #1d1160; 
+    cursor: url('img/c.png'), auto;
+}
+
+
+
+nav {
+    background: #7736d1;
+    background: linear-gradient(90deg, rgba(119, 54, 209, 1) 0%, rgba(98, 87, 199, 1) 50%, rgba(83, 142, 237, 1) 100%);
+}
+
+ul {
+    display: flex;
+    justify-content: end;
+    border: 2px solid black;
+    border-radius: 8px;
+    height: 6vh;
+}
+
+a {
+    text-decoration: none;
+    color: #1d1160;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    gap: 5%;
+    align-items: center;
+    padding-right: 3vw;
+}
+
+li {
+    background-color: #DDA0DD;
+    padding: .7%;
+    border-radius: 12px;
+    transition: transform .5s ease;
+}
+
+li:hover {
+    background-color: #E6E6FA;
+    transform: scale(1.1);
+}
+
+h2 {
+    margin-right: 52%;
+    color: #DDA0DD;
+}
+
+img {
+    width: 450px;
+    height: 450px;
+    border-radius: 20px;
+    transition: transform .75s linear;
+    animation: glow 1s linear infinite;
+    position: relative;
+    z-index: 1;
+}
+
+.info {
+    position: absolute;
+    z-index: 0;
+    color: white; 
+    padding: 50px;
+    line-height: 50px;
+}
+
+.head {
+    color: red;
+}
+
+@keyframes glow {
+    0% {box-shadow: 2px 2px .5px rgb(0, 47, 255), -2px -2px .5px rgb(20, 63, 255);}
+    25% {box-shadow: 2px 2px .5px rgb(29, 13, 255), 2px 2px .5px rgb(29, 13, 255);}
+    50% {box-shadow: 2px 2px .5px rgb(33, 148, 255), 2px 2px .5px rgb(33, 148, 255);}
+    75% {box-shadow: 2px 2px .5px rgb(0, 35, 189),  2px 2px .5px rgb(0, 35, 189);}
+    100% {box-shadow: 2px 2px .5px rgb(0, 19, 106), 2px 2px .5px rgb(0, 19, 106);}
+}
+
+img:hover {
+    transform: rotateY(-90deg);
+}
+
+
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    gap: 40px;
+}
+
+.row1 {
+    display: flex;
+    gap: 30px;
+}
+
+.row2 {
+    display: flex;
+    gap: 30px;
+}
+
+.row3 {
+    display: flex;
+    gap: 30px;
+}
+
+.img-box {
+    background-color: black;
+    border-radius: 20px;
+    transition: transform .5s ease;
+    display: flex;
+}
+
+.img-box:hover {
+    transform: translateY(-5px);
+}
